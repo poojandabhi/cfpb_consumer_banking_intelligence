@@ -1,0 +1,7 @@
+{
+  "source_name": "CFPB Consumer Complaint Database",
+  "bulk_url": "https://files.consumerfinance.gov/ccdb/complaints.csv.zip",
+  "raw_filename": "complaints.csv.zip",
+  "curated_filename": "complaints_curated.parquet",
+  "duckdb_filename": "cfpb_complaints.duckdb"
+}
